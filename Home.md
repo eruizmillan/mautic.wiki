@@ -1,4 +1,4 @@
-Welcome to the mautic wiki!
+Manuales de configuración
 
 
-https://www.howtoforge.com/a-short-introduction-to-cron-jobs
+
