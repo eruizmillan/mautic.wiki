@@ -3,7 +3,7 @@
 Process Email Queue
 If the system is configured to queue emails to the filesystem, a cron job is required to process them.
 
-> php /path/to/mautic/app/console mautic:emails:send
+`php /path/to/mautic/app/console mautic:emails:send`
 
 Fetch and Process Monitored Email
 If using the Bounce Management,
@@ -13,4 +13,4 @@ If using the Bounce Management,
 Social Monitoring
 If using the Social Monitoring,
 
-php /path/to/mautic/app/console mautic:social:monitoring
+`php /path/to/mautic/app/console mautic:social:monitoring`
