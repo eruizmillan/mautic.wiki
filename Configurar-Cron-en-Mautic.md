@@ -1,0 +1,1 @@
+[Configurar cron de Mautic en Linux](https://www.howtoforge.com/a-short-introduction-to-cron-jobs)
