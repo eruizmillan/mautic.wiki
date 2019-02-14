@@ -14,3 +14,4 @@ Social Monitoring
 If using the Social Monitoring,
 
 `php /path/to/mautic/app/console mautic:social:monitoring`
+
