@@ -27,25 +27,36 @@ cursor = db.cursor()
 
 ### Synchronize database with Mautic
 
-`with open('/tmp/whmcs_data', 'r') as file:`
-       `for line in file:`
-               `i = "insert into mk141_leads(owner_id,status,is_published,created_by,created_by_user,points,email,firstname,lastname,company,mobile,state,country,signup_date,last_login) values (4,'Active',1,4,'Fabio gallese',0,'"`
-               `i += line.split("|")[3]+"','"`
-               `i += line.split("|")[0]+"','"`
-               `i += line.split("|")[1]+"','"`
-               `i += line.split("|")[2]+"','"`
-               `i += line.split("|")[6]+"','"`
-               `i += line.split("|")[8].strip("\n")+"','"`
-               `i += line.split("|")[7]+"',"`
-               `i += "now(),"`
-               `i += "now())"`
-               `print i`
-               `cursor.execute(i)`
+#!/usr/bin/python
 
-`db.commit()`
-`db.close()`
+import MySQLdb, os, sys
 
-`fo = open("/tmp/whmcs_data", "rw+")`
-`fo.truncate()`
-`fo.close()`
+if os.stat('/tmp/whmcs_data').st_size < 5:
+       sys.exit(0)
+
+db = MySQLdb.connect("94.247.31.107","whmcs","unPass!3124","mautic_141",charset="utf8", use_unicode=True)
+cursor = db.cursor()
+
+
+with open('/tmp/whmcs_data', 'r') as file:
+       for line in file:
+               i = "insert into mk141_leads(owner_id,status,is_published,created_by,created_by_user,points,email,firstname,lastname,company,mobile,state,country,signup_date,last_login) values (4,'Active',1,4,'Fabio gallese',0,'"
+               i += line.split("|")[3]+"','"
+               i += line.split("|")[0]+"','"
+               i += line.split("|")[1]+"','"
+               i += line.split("|")[2]+"','"
+               i += line.split("|")[6]+"','"
+               i += line.split("|")[8].strip("\n")+"','"
+               i += line.split("|")[7]+"',"
+               i += "now(),"
+               i += "now())"
+               print i
+               cursor.execute(i)
+
+db.commit()
+db.close()
+
+fo = open("/tmp/whmcs_data", "rw+")
+fo.truncate()
+fo.close()
 
