@@ -1,5 +1,9 @@
 Manuales de configuración
-Configuraciones previas en el servidor con Plesk
+Configuraciones previas en el servidor con Plesk:
+
+1. Configuración de horario
+1. PHP 7.x
+1. Configuración certificado SSL
 
 `always_populate_raw_post_data = -1 `
 
