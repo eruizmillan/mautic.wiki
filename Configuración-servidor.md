@@ -15,3 +15,5 @@ Alerta de modificaciones a realizar en la configuración
 
 Configuración de la base de datos
 ![](https://www.evernote.com/shard/s234/sh/a9397a27-37a7-4f76-bd41-3e46d93bdbfb/47bbf0e70da55a33/res/2273a40b-935c-4068-9846-956a5085cffc/skitch.png)
+
+![](https://www.evernote.com/shard/s234/sh/137214b2-2ef9-4af8-88b9-3589ab4d3b55/cd90f44c8e96cb32/res/7cec54b8-2ea6-4d71-8541-5f358d3024da/skitch.png)
